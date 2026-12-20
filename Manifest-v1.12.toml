@@ -2163,9 +2163,9 @@ weakdeps = ["Makie"]
 
 [[deps.MicroclimateMapper]]
 deps = ["ArchGDAL", "BiophysicalGeometry", "CommonSolve", "ConstructionBase", "DataInterpolations", "Dates", "Downloads", "FillArrays", "Flatten", "FluidProperties", "GLMakie", "GeoFormatTypes", "GeoInterface", "Geomorphometry", "HeatExchange", "JSON3", "Microclimate", "ModelParameters", "NCDatasets", "PointDataSources", "Proj", "RasterDataSources", "Rasters", "Setfield", "SolarRadiation", "StaticArrays", "Statistics", "URIs", "Unitful", "UnitfulMoles"]
-git-tree-sha1 = "d8c7b4873dedbea59a090031c3057c8ce59c944e"
-repo-rev = "seas5"
-repo-url = "https://github.com/BiophysicalEcology/MicroclimateMapper.jl"
+git-tree-sha1 = "abdac3b1043b32d529d630f634261b658db9711f"
+repo-rev = "63df632"
+repo-url = "https://github.com/johnbaums/MicroclimateMapper.jl.git"
 uuid = "e0e7f0f3-f3e4-4128-a017-ba7c8101b3e1"
 version = "0.1.0"
 
